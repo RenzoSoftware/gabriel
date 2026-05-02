@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/cuestionario_viera.html" },
+    { "source": "/(.*)", "destination": "/cuestionario_viera.html" }
+  ]
+}
